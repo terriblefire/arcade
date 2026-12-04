@@ -1,3 +1,6 @@
 [submodule "TF0060DCA"]
 	path = TF0060DCA
 	url = https://github.com/terriblefire/tf0060dca
+[submodule "TF0070RGB"]
+	path = TF0070RGB
+	url = https://github.com/terriblefire/tf0070rgb
